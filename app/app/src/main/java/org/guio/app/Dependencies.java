@@ -8,12 +8,17 @@ import org.jooq.SQLDialect;
 import org.jooq.impl.DSL;
 
 public final class Dependencies {
-    private static RDependencies instance;
+    @SuppressWarnings("java:S3077") // RDependencies é um Record. Records são imutáveis. Logo, são thread-safe.
+    private static volatile RDependencies instance;
     private Dependencies() {}
 
-    public static synchronized RDependencies get() {
+    public static RDependencies get() {
         if (instance == null) {
-            initializeDefaultDependencies();
+        	synchronized (Dependencies.class) {
+				if (instance == null) {
+					initializeDefaultDependencies();
+				}
+			}
         }
         return instance;
     }
