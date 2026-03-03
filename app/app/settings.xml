@@ -1,0 +1,17 @@
+<settings>
+  <profiles>
+    <profile>
+      <id>database</id>
+      <properties>
+        <env.DB_HOST>localhost</env.DB_HOST>
+        <env.DB_PORT>5432</env.DB_PORT>
+        <env.DB_NAME>Guio</env.DB_NAME>
+        <env.DB_USER>usuario_teste</env.DB_USER>
+        <env.DB_PASSWORD>senha_teste</env.DB_PASSWORD>
+      </properties>
+    </profile>
+  </profiles>
+  <activeProfiles>
+    <activeProfile>database</activeProfile>
+  </activeProfiles>
+</settings>

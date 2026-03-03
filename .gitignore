@@ -1,0 +1,11 @@
+.aider*
+guio-workspace/.metadata/
+guio-workspace/.sonarlint/
+/app/app/logs/
+.claude*
+CONVENTIONS.md
+CLAUDE.md
+docs/procedimento_cadastro_pagador.md
+docs/procedimentos_ambiente.md
+docs/queries_comuns.md
+app/app/settings.xml
